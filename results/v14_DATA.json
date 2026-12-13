@@ -1,0 +1,2281 @@
+{
+  "version": "v14",
+  "generated_utc": "2026-12-13T14:42:06+00:00",
+  "cv": {
+    "rows": 6592,
+    "predictions": 19149,
+    "physical_keys": 6592,
+    "bases": {
+      "thermompnn": 6140,
+      "esm_if1": 6417,
+      "esm2": 6592
+    }
+  },
+  "mutant_structures": {
+    "attempted": 985,
+    "built": 0,
+    "valid_features": 979
+  },
+  "cross_ph_pairs": 741,
+  "foldx": {
+    "physical_rows": 1425,
+    "physical_mutations": 568,
+    "manifest_rows": 568,
+    "manifest": {
+      "foldx_raw_mutations": 750,
+      "foldx_physical_mutations": 568,
+      "combined_ok": 568,
+      "collapsed_aliases": 182,
+      "alias_groups_with_multiple": 0,
+      "missing": 0,
+      "missing_examples": []
+    }
+  },
+  "geoddg": {
+    "inputs_qc": {
+      "manifest_rows": 568,
+      "input_rows": 568,
+      "ok": 568,
+      "coverage": 1.0,
+      "pdbs": 58,
+      "failures": []
+    },
+    "leakage": {
+      "n_eval_structures": 58,
+      "n_s8754_rows": 8754,
+      "n_s8754_structures": 274,
+      "n_s8754_mutations": 5905,
+      "exact_protein_overlap": 6,
+      "exact_sequence_overlap": 18,
+      "exact_mutation_overlap": 17,
+      "homology_30pct_overlap": 50,
+      "homology_30pct_fraction": 0.8620689655172413,
+      "homology_30pct_all": [
+        "101M_A",
+        "107L_A",
+        "133L_A",
+        "1A19_A",
+        "1A2P_A",
+        "1A2Q_A",
+        "1A2T_A",
+        "1A2W_A",
+        "1A50_A",
+        "1A5E_A",
+        "1AAL_A",
+        "1ACA_A",
+        "1AKK_A",
+        "1ATU_A",
+        "1AY7_A",
+        "1AYF_A",
+        "1B2M_A",
+        "1BA2_A",
+        "1BP2_A",
+        "1BXW_A",
+        "1CD9_A",
+        "1CHH_A",
+        "1COA_I",
+        "1COP_D",
+        "1CQN_A",
+        "1DDR_A",
+        "1DVV_A",
+        "1EM7_A",
+        "1EYU_A",
+        "1F21_A",
+        "1F6M_C",
+        "1FLV_A",
+        "1G5W_A",
+        "1H4A_X",
+        "1HTI_A",
+        "1I45_A",
+        "1IO2_A",
+        "1K85_A",
+        "1LLI_A",
+        "1MIT_A",
+        "1MM4_A",
+        "1NAQ_A",
+        "1QBF_A",
+        "1QQV_A",
+        "1RW5_A",
+        "1TM1_I",
+        "1V7Y_A",
+        "2L3Y_A",
+        "2SIC_I",
+        "7TD6_1"
+      ],
+      "non_homologous_all": [
+        "11TD_R",
+        "1AZV_A",
+        "1CSG_A",
+        "1DIV_A",
+        "1EFE_A",
+        "1FM6_D",
+        "2MWG_A",
+        "5VP3_A"
+      ],
+      "snase_eval_mutations": 77,
+      "snase_eval_pdbs": [
+        "1A2T"
+      ],
+      "snase_exact_in_s8754": [],
+      "snase_30pct_homology": [
+        "1A2T_A"
+      ],
+      "homology_examples": [
+        "101M_A",
+        "107L_A",
+        "133L_A",
+        "1A19_A",
+        "1A2P_A",
+        "1A2Q_A",
+        "1A2T_A",
+        "1A2W_A",
+        "1A50_A",
+        "1A5E_A",
+        "1AAL_A",
+        "1ACA_A",
+        "1AKK_A",
+        "1ATU_A",
+        "1AY7_A",
+        "1AYF_A",
+        "1B2M_A",
+        "1BA2_A",
+        "1BP2_A",
+        "1BXW_A",
+        "1CD9_A",
+        "1CHH_A",
+        "1COA_I",
+        "1COP_D",
+        "1CQN_A",
+        "1DDR_A",
+        "1DVV_A",
+        "1EM7_A",
+        "1EYU_A",
+        "1F21_A"
+      ]
+    },
+    "predictions_rows": 1497,
+    "predictions_ok": 1497,
+    "eval": {
+      "n_rows": 1000,
+      "n_extreme": 772,
+      "sign_r": -0.8073963900529663,
+      "sign_flip": true,
+      "native_delta_r": 0.0008822172602832579,
+      "native_delta_r_ci": [
+        -0.000941795827664632,
+        0.00395883053685796
+      ],
+      "r_at_measured": 0.8073963900529663,
+      "r_at_pH7": 0.806514172792683,
+      "method_strata": {
+        "Thermal": {
+          "n": 344,
+          "delta_r": 0.0013675254604902376
+        },
+        "GdnHCl": {
+          "n": 250,
+          "delta_r": 0.0009158498531728343
+        },
+        "Urea": {
+          "n": 169,
+          "delta_r": -0.0002504542149500688
+        }
+      },
+      "h3": {
+        "n_pairs": 492,
+        "rho": 0.06836790671155374,
+        "rho_ci": [
+          -0.06777402870238565,
+          0.40446862435638165
+        ],
+        "n_ionizable": 492,
+        "rho_ionizable": 0.06836790671155374,
+        "rho_ionizable_ci": [
+          -0.06777402870238565,
+          0.40446862435638165
+        ],
+        "rho_without_snase": 0.20764941291795322,
+        "n_without_snase": 200,
+        "rho_without_snase_ci": [
+          -0.10961235066255223,
+          0.48881001910018357
+        ],
+        "rho_mutation_weighted": 0.19400831437018823,
+        "rho_mutation_weighted_ci": [
+          -0.05029703497353719,
+          0.45233770562124903
+        ],
+        "method_rho": {
+          "Thermal": {
+            "n": 120,
+            "rho": 0.3034111782480321
+          },
+          "GdnHCl": {
+            "n": 343,
+            "rho": 0.09910880141831059
+          }
+        },
+        "compression_pair": {
+          "Asp/Glu": {
+            "n": 345,
+            "median_abs_ratio": 0.024873959390740653
+          },
+          "His": {
+            "n": 49,
+            "median_abs_ratio": 0.05288383899590908
+          },
+          "Lys/Arg": {
+            "n": 56,
+            "median_abs_ratio": 0.043296564162884216
+          }
+        },
+        "signed_slope": {
+          "Asp/Glu": {
+            "n": 360,
+            "median_pred": -0.0014542937278747559,
+            "median_exp": 0.6499999999999999
+          },
+          "His": {
+            "n": 53,
+            "median_pred": 0.004303609883343733,
+            "median_exp": 0.11666666666666665
+          },
+          "Lys/Arg": {
+            "n": 66,
+            "median_pred": -0.009473274151484173,
+            "median_exp": -0.4166666666666667
+          }
+        }
+      },
+      "compression_by_type": {
+        "AspGlu": {
+          "n": 63,
+          "median_measured": 1.2000000000000002,
+          "median_pred": 0.05543160438537598,
+          "median_abs_ratio": 0.03890315691630046
+        },
+        "LysArg": {
+          "n": 21,
+          "median_measured": 0.5,
+          "median_pred": 0.03129005432128906,
+          "median_abs_ratio": 0.09303092956542974
+        },
+        "His": {
+          "n": 10,
+          "median_measured": 0.9949999999999999,
+          "median_pred": 0.01927947998046875,
+          "median_abs_ratio": 0.02309795401313089
+        }
+      },
+      "within": {
+        "n": 298,
+        "r": -0.02712582708299894,
+        "ci": [
+          -0.14289479719748435,
+          0.38543785585042356
+        ],
+        "n_proteins": 13
+      },
+      "leakage": {
+        "n_eval_structures": 58,
+        "n_s8754_rows": 8754,
+        "n_s8754_structures": 274,
+        "n_s8754_mutations": 5905,
+        "exact_protein_overlap": 6,
+        "exact_sequence_overlap": 18,
+        "exact_mutation_overlap": 17,
+        "homology_30pct_overlap": 50,
+        "homology_30pct_fraction": 0.8620689655172413,
+        "homology_30pct_all": [
+          "101M_A",
+          "107L_A",
+          "133L_A",
+          "1A19_A",
+          "1A2P_A",
+          "1A2Q_A",
+          "1A2T_A",
+          "1A2W_A",
+          "1A50_A",
+          "1A5E_A",
+          "1AAL_A",
+          "1ACA_A",
+          "1AKK_A",
+          "1ATU_A",
+          "1AY7_A",
+          "1AYF_A",
+          "1B2M_A",
+          "1BA2_A",
+          "1BP2_A",
+          "1BXW_A",
+          "1CD9_A",
+          "1CHH_A",
+          "1COA_I",
+          "1COP_D",
+          "1CQN_A",
+          "1DDR_A",
+          "1DVV_A",
+          "1EM7_A",
+          "1EYU_A",
+          "1F21_A",
+          "1F6M_C",
+          "1FLV_A",
+          "1G5W_A",
+          "1H4A_X",
+          "1HTI_A",
+          "1I45_A",
+          "1IO2_A",
+          "1K85_A",
+          "1LLI_A",
+          "1MIT_A",
+          "1MM4_A",
+          "1NAQ_A",
+          "1QBF_A",
+          "1QQV_A",
+          "1RW5_A",
+          "1TM1_I",
+          "1V7Y_A",
+          "2L3Y_A",
+          "2SIC_I",
+          "7TD6_1"
+        ],
+        "non_homologous_all": [
+          "11TD_R",
+          "1AZV_A",
+          "1CSG_A",
+          "1DIV_A",
+          "1EFE_A",
+          "1FM6_D",
+          "2MWG_A",
+          "5VP3_A"
+        ],
+        "snase_eval_mutations": 77,
+        "snase_eval_pdbs": [
+          "1A2T"
+        ],
+        "snase_exact_in_s8754": [],
+        "snase_30pct_homology": [
+          "1A2T_A"
+        ],
+        "homology_examples": [
+          "101M_A",
+          "107L_A",
+          "133L_A",
+          "1A19_A",
+          "1A2P_A",
+          "1A2Q_A",
+          "1A2T_A",
+          "1A2W_A",
+          "1A50_A",
+          "1A5E_A",
+          "1AAL_A",
+          "1ACA_A",
+          "1AKK_A",
+          "1ATU_A",
+          "1AY7_A",
+          "1AYF_A",
+          "1B2M_A",
+          "1BA2_A",
+          "1BP2_A",
+          "1BXW_A",
+          "1CD9_A",
+          "1CHH_A",
+          "1COA_I",
+          "1COP_D",
+          "1CQN_A",
+          "1DDR_A",
+          "1DVV_A",
+          "1EM7_A",
+          "1EYU_A",
+          "1F21_A"
+        ]
+      },
+      "independent_lt30": {
+        "n_rows": 54,
+        "n_extreme": 53,
+        "r_at_measured": 0.6234084454454233,
+        "r_at_pH7": 0.6217189697976199,
+        "delta_r": 0.0016894756478034179,
+        "delta_r_ci": [
+          -0.0034016393631836938,
+          0.006424107129795614
+        ],
+        "rho": NaN,
+        "rho_ci": [
+          null,
+          null
+        ],
+        "rho_without_snase": NaN,
+        "within": {
+          "n": 10,
+          "r": -0.27915026195871745,
+          "ci": [
+            null,
+            null
+          ],
+          "n_proteins": 1
+        },
+        "compression": {}
+      }
+    }
+  },
+  "endpoints": {
+    "h1_h2": {
+      "esm2|extreme_ionizable": {
+        "n": 836,
+        "n_proteins": 73,
+        "base_r": 0.1276360310811413,
+        "base_rmse": 2.8122587762251863,
+        "ridge_r": 0.13265049947619287,
+        "ridge_rmse": 2.918098707160183,
+        "dr_ridge": 0.005014468395051569,
+        "drmse_ridge": 0.10583993093499666,
+        "rel_rmse_gain_ridge": -0.03763520335673467,
+        "lgbm_r": 0.4234554773424315,
+        "lgbm_rmse": 2.6088252040776236,
+        "dr_ridge_ci": [
+          -0.09418153039933637,
+          0.09811813035618427
+        ]
+      },
+      "esm2|extreme_ionizable|Thermal": {
+        "n": 368,
+        "n_proteins": 30,
+        "base_r": 0.2428567102948082,
+        "base_rmse": 2.2719139129880452,
+        "ridge_r": 0.22849707582056206,
+        "ridge_rmse": 2.3475574466061824,
+        "dr_ridge": -0.014359634474246152,
+        "drmse_ridge": 0.07564353361813714
+      },
+      "esm2|extreme_ionizable|GdnHCl": {
+        "n": 263,
+        "n_proteins": 29,
+        "base_r": -0.1960921228041874,
+        "base_rmse": 4.0013580167243585,
+        "ridge_r": -0.219307479932456,
+        "ridge_rmse": 4.185671201973104,
+        "dr_ridge": -0.02321535712826861,
+        "drmse_ridge": 0.18431318524874563
+      },
+      "esm2|extreme_ionizable|Urea": {
+        "n": 195,
+        "n_proteins": 29,
+        "base_r": 0.24599193943270478,
+        "base_rmse": 1.5211258659212605,
+        "ridge_r": 0.341682170561201,
+        "ridge_rmse": 1.526902442273729,
+        "dr_ridge": 0.0956902311284962,
+        "drmse_ridge": 0.005776576352468421
+      },
+      "esm2|neutral_nonionizable": {
+        "n": 1884,
+        "n_proteins": 127,
+        "base_r": 0.19116470382988696,
+        "base_rmse": 1.9098203850289983,
+        "ridge_r": 0.19116470382988696,
+        "ridge_rmse": 1.9098203850289983,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0,
+        "rel_rmse_gain_ridge": 0.0,
+        "lgbm_r": 0.20143619936101584,
+        "lgbm_rmse": 1.8924730069603035,
+        "dr_ridge_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "esm2|neutral_nonionizable|Thermal": {
+        "n": 367,
+        "n_proteins": 53,
+        "base_r": 0.22804997827427967,
+        "base_rmse": 1.618194628819814,
+        "ridge_r": 0.22804997827427967,
+        "ridge_rmse": 1.618194628819814,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "esm2|neutral_nonionizable|GdnHCl": {
+        "n": 956,
+        "n_proteins": 63,
+        "base_r": 0.14402551698151045,
+        "base_rmse": 1.8792255015674588,
+        "ridge_r": 0.14402551698151045,
+        "ridge_rmse": 1.8792255015674588,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "esm2|neutral_nonionizable|Urea": {
+        "n": 530,
+        "n_proteins": 52,
+        "base_r": 0.2551829258478429,
+        "base_rmse": 2.147272401861618,
+        "ridge_r": 0.2551829258478429,
+        "ridge_rmse": 2.147272401861618,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "esm2|all": {
+        "n": 6592,
+        "n_proteins": 227,
+        "base_r": 0.1614524022440952,
+        "base_rmse": 2.1070442389206203,
+        "ridge_r": 0.16297662495583884,
+        "ridge_rmse": 2.152146310691181,
+        "dr_ridge": 0.001524222711743628,
+        "drmse_ridge": 0.04510207177056058,
+        "rel_rmse_gain_ridge": -0.02140537485518819,
+        "lgbm_r": 0.270740333182201,
+        "lgbm_rmse": 2.0695279725632814,
+        "dr_ridge_ci": [
+          -0.0346324879246148,
+          0.047517435372590254
+        ]
+      },
+      "esm2|all|Thermal": {
+        "n": 1968,
+        "n_proteins": 96,
+        "base_r": 0.25020902740967327,
+        "base_rmse": 1.9523227728481436,
+        "ridge_r": 0.2645061216921854,
+        "ridge_rmse": 1.9609285039831241,
+        "dr_ridge": 0.014297094282512135,
+        "drmse_ridge": 0.008605731134980532
+      },
+      "esm2|all|GdnHCl": {
+        "n": 2704,
+        "n_proteins": 114,
+        "base_r": 0.08423161807598628,
+        "base_rmse": 2.3754231722449832,
+        "ridge_r": 0.03672906389209696,
+        "ridge_rmse": 2.4661199302197883,
+        "dr_ridge": -0.04750255418388932,
+        "drmse_ridge": 0.09069675797480503
+      },
+      "esm2|all|Urea": {
+        "n": 1819,
+        "n_proteins": 102,
+        "base_r": 0.21172570436717136,
+        "base_rmse": 1.8342985046453495,
+        "ridge_r": 0.24397374429280308,
+        "ridge_rmse": 1.8409104633520679,
+        "dr_ridge": 0.032248039925631716,
+        "drmse_ridge": 0.006611958706718379
+      },
+      "esm_if1|extreme_ionizable": {
+        "n": 825,
+        "n_proteins": 72,
+        "base_r": 0.47582640884159216,
+        "base_rmse": 2.5370305321169306,
+        "ridge_r": 0.40346255248007773,
+        "ridge_rmse": 2.613054828083868,
+        "dr_ridge": -0.07236385636151443,
+        "drmse_ridge": 0.0760242959669375,
+        "rel_rmse_gain_ridge": -0.029965857724030563,
+        "lgbm_r": 0.5445221346854472,
+        "lgbm_rmse": 2.409199268919435,
+        "dr_ridge_ci": [
+          -0.11057836278662177,
+          0.046677441653234786
+        ]
+      },
+      "esm_if1|extreme_ionizable|Thermal": {
+        "n": 368,
+        "n_proteins": 30,
+        "base_r": 0.47815205561652707,
+        "base_rmse": 2.037803091601972,
+        "ridge_r": 0.42930354217906636,
+        "ridge_rmse": 2.0972224556087693,
+        "dr_ridge": -0.04884851343746072,
+        "drmse_ridge": 0.05941936400679726
+      },
+      "esm_if1|extreme_ionizable|GdnHCl": {
+        "n": 259,
+        "n_proteins": 28,
+        "base_r": 0.4398751127646883,
+        "base_rmse": 3.5732150716506728,
+        "ridge_r": 0.301938658435822,
+        "ridge_rmse": 3.695058125087167,
+        "dr_ridge": -0.1379364543288663,
+        "drmse_ridge": 0.12184305343649404
+      },
+      "esm_if1|extreme_ionizable|Urea": {
+        "n": 188,
+        "n_proteins": 28,
+        "base_r": 0.20829905600414853,
+        "base_rmse": 1.5537370158829238,
+        "ridge_r": 0.2930661018405172,
+        "ridge_rmse": 1.5670290924200827,
+        "dr_ridge": 0.08476704583636865,
+        "drmse_ridge": 0.013292076537158914
+      },
+      "esm_if1|neutral_nonionizable": {
+        "n": 1836,
+        "n_proteins": 127,
+        "base_r": 0.2899960345696363,
+        "base_rmse": 1.8845589262700286,
+        "ridge_r": 0.2899960345696363,
+        "ridge_rmse": 1.8845589262700286,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0,
+        "rel_rmse_gain_ridge": 0.0,
+        "lgbm_r": 0.29753407220444805,
+        "lgbm_rmse": 1.8773309306208714,
+        "dr_ridge_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "esm_if1|neutral_nonionizable|Thermal": {
+        "n": 363,
+        "n_proteins": 53,
+        "base_r": 0.3035535225081903,
+        "base_rmse": 1.6314083961496253,
+        "ridge_r": 0.3035535225081903,
+        "ridge_rmse": 1.6314083961496253,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "esm_if1|neutral_nonionizable|GdnHCl": {
+        "n": 921,
+        "n_proteins": 63,
+        "base_r": 0.3144417241703026,
+        "base_rmse": 1.8257242628950723,
+        "ridge_r": 0.3144417241703026,
+        "ridge_rmse": 1.8257242628950723,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "esm_if1|neutral_nonionizable|Urea": {
+        "n": 521,
+        "n_proteins": 52,
+        "base_r": 0.2650938223074489,
+        "base_rmse": 2.1423463410286834,
+        "ridge_r": 0.2650938223074489,
+        "ridge_rmse": 2.1423463410286834,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "esm_if1|all": {
+        "n": 6417,
+        "n_proteins": 225,
+        "base_r": 0.3791489353684236,
+        "base_rmse": 1.9646010418420161,
+        "ridge_r": 0.35126265560578895,
+        "ridge_rmse": 2.002552591952856,
+        "dr_ridge": -0.027886279762634636,
+        "drmse_ridge": 0.03795155011084006,
+        "rel_rmse_gain_ridge": -0.01931768807129236,
+        "lgbm_r": 0.40424012774690704,
+        "lgbm_rmse": 1.9522572309598385,
+        "dr_ridge_ci": [
+          -0.050603967398960725,
+          0.010940545164679084
+        ]
+      },
+      "esm_if1|all|Thermal": {
+        "n": 1956,
+        "n_proteins": 96,
+        "base_r": 0.4463600227364208,
+        "base_rmse": 1.807353599422381,
+        "ridge_r": 0.4297806959899389,
+        "ridge_rmse": 1.825501964719372,
+        "dr_ridge": -0.01657932674648188,
+        "drmse_ridge": 0.01814836529699093
+      },
+      "esm_if1|all|GdnHCl": {
+        "n": 2607,
+        "n_proteins": 113,
+        "base_r": 0.406770174255443,
+        "base_rmse": 2.1517959834446474,
+        "ridge_r": 0.32875450740571455,
+        "ridge_rmse": 2.2220681504735094,
+        "dr_ridge": -0.07801566684972844,
+        "drmse_ridge": 0.07027216702886196
+      },
+      "esm_if1|all|Urea": {
+        "n": 1753,
+        "n_proteins": 101,
+        "base_r": 0.2484816424481247,
+        "base_rmse": 1.846404456848068,
+        "ridge_r": 0.26178805260652416,
+        "ridge_rmse": 1.853738474055179,
+        "dr_ridge": 0.013306410158399451,
+        "drmse_ridge": 0.007334017207111021
+      },
+      "thermompnn|extreme_ionizable": {
+        "n": 786,
+        "n_proteins": 66,
+        "base_r": 0.6584464486867316,
+        "base_rmse": 2.2470382359696472,
+        "ridge_r": 0.6065079057222098,
+        "ridge_rmse": 2.3394292830129766,
+        "dr_ridge": -0.05193854296452183,
+        "drmse_ridge": 0.09239104704332934,
+        "rel_rmse_gain_ridge": -0.04111681126042813,
+        "lgbm_r": 0.6506216396130118,
+        "lgbm_rmse": 2.2034658709701995,
+        "dr_ridge_ci": [
+          -0.07954867622211567,
+          0.005255310370271025
+        ]
+      },
+      "thermompnn|extreme_ionizable|Thermal": {
+        "n": 348,
+        "n_proteins": 27,
+        "base_r": 0.5171086858214906,
+        "base_rmse": 2.0139176466834225,
+        "ridge_r": 0.5121345935258146,
+        "ridge_rmse": 2.00827089424256,
+        "dr_ridge": -0.004974092295676025,
+        "drmse_ridge": -0.005646752440862546
+      },
+      "thermompnn|extreme_ionizable|GdnHCl": {
+        "n": 258,
+        "n_proteins": 27,
+        "base_r": 0.718018952787641,
+        "base_rmse": 2.980377405143732,
+        "ridge_r": 0.6673788813456821,
+        "ridge_rmse": 3.179220040796877,
+        "dr_ridge": -0.05064007144195892,
+        "drmse_ridge": 0.19884263565314475
+      },
+      "thermompnn|extreme_ionizable|Urea": {
+        "n": 171,
+        "n_proteins": 26,
+        "base_r": 0.6028031887716262,
+        "base_rmse": 1.2281288155041157,
+        "ridge_r": 0.6136397935670431,
+        "ridge_rmse": 1.2732501070437596,
+        "dr_ridge": 0.010836604795416926,
+        "drmse_ridge": 0.04512129153964395
+      },
+      "thermompnn|neutral_nonionizable": {
+        "n": 1784,
+        "n_proteins": 122,
+        "base_r": 0.4361430379539099,
+        "base_rmse": 1.7439546232351608,
+        "ridge_r": 0.4361430379539099,
+        "ridge_rmse": 1.7439546232351608,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0,
+        "rel_rmse_gain_ridge": 0.0,
+        "lgbm_r": 0.44381623550407223,
+        "lgbm_rmse": 1.7346864083635596,
+        "dr_ridge_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "thermompnn|neutral_nonionizable|Thermal": {
+        "n": 359,
+        "n_proteins": 53,
+        "base_r": 0.3899571610223625,
+        "base_rmse": 1.558465100676754,
+        "ridge_r": 0.3899571610223625,
+        "ridge_rmse": 1.558465100676754,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "thermompnn|neutral_nonionizable|GdnHCl": {
+        "n": 887,
+        "n_proteins": 59,
+        "base_r": 0.4764775039661768,
+        "base_rmse": 1.6450824175257124,
+        "ridge_r": 0.4764775039661768,
+        "ridge_rmse": 1.6450824175257124,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "thermompnn|neutral_nonionizable|Urea": {
+        "n": 510,
+        "n_proteins": 49,
+        "base_r": 0.4044067128745187,
+        "base_rmse": 2.0154846573850675,
+        "ridge_r": 0.4044067128745187,
+        "ridge_rmse": 2.0154846573850675,
+        "dr_ridge": 0.0,
+        "drmse_ridge": 0.0
+      },
+      "thermompnn|all": {
+        "n": 6140,
+        "n_proteins": 215,
+        "base_r": 0.5159333349444161,
+        "base_rmse": 1.812053718284347,
+        "ridge_r": 0.483490611650873,
+        "ridge_rmse": 1.8580106246255605,
+        "dr_ridge": -0.032442723293543085,
+        "drmse_ridge": 0.04595690634121352,
+        "rel_rmse_gain_ridge": -0.02536177922182436,
+        "lgbm_r": 0.5140647595629914,
+        "lgbm_rmse": 1.8245718474391004,
+        "dr_ridge_ci": [
+          -0.0548845927586393,
+          0.00436592170639203
+        ]
+      },
+      "thermompnn|all|Thermal": {
+        "n": 1871,
+        "n_proteins": 92,
+        "base_r": 0.528358536527619,
+        "base_rmse": 1.689315795708269,
+        "ridge_r": 0.524106738847519,
+        "ridge_rmse": 1.6949877782186495,
+        "dr_ridge": -0.004251797680099978,
+        "drmse_ridge": 0.005671982510380591
+      },
+      "thermompnn|all|GdnHCl": {
+        "n": 2501,
+        "n_proteins": 107,
+        "base_r": 0.5795034151105863,
+        "base_rmse": 1.9115898269356715,
+        "ridge_r": 0.5078929027876851,
+        "ridge_rmse": 2.0118358316420384,
+        "dr_ridge": -0.07161051232290128,
+        "drmse_ridge": 0.10024600470636691
+      },
+      "thermompnn|all|Urea": {
+        "n": 1673,
+        "n_proteins": 96,
+        "base_r": 0.36084029662900546,
+        "base_rmse": 1.7928376315487515,
+        "ridge_r": 0.36343491528925514,
+        "ridge_rmse": 1.7947475747415804,
+        "dr_ridge": 0.0025946186602496812,
+        "drmse_ridge": 0.001909943192828889
+      }
+    },
+    "h3_esm2": {
+      "n_pairs": 741,
+      "n_mutations": 351,
+      "n_proteins": 31,
+      "rho_beta_base": NaN,
+      "rho_beta_base_ci": [
+        NaN,
+        NaN
+      ],
+      "rho_beta_ridge": 0.14630317051882719,
+      "rho_beta_ridge_ci": [
+        -0.1701308751881712,
+        0.4013249212249586
+      ],
+      "rho_ridge_ci_mutation": [
+        0.01322370939276443,
+        0.25869417955354496
+      ],
+      "rho_ridge_without_P00644": 0.21104087181004624,
+      "n_without_P00644": 439,
+      "rho_mutation_weighted": -0.05363210572030542,
+      "perm_p": 0.0013997200559888023,
+      "perm_null_median": -0.007218811942374784,
+      "lopo_min": 0.036611106734735936,
+      "lopo_max": 0.21104087181004624,
+      "lopo_sign_flip": false,
+      "lopo": {
+        "P00004": 0.1456,
+        "P00044": 0.1459,
+        "P00644": 0.211,
+        "P00648": 0.1464,
+        "P00651": 0.1439,
+        "P00720": 0.0366,
+        "P00974": 0.1442,
+        "P01006": 0.1388,
+        "P01051": 0.1445,
+        "P01053": 0.1439,
+        "P01236": 0.1453,
+        "P02185": 0.1451,
+        "P02417": 0.1438,
+        "P02640": 0.1458,
+        "P03040": 0.1456,
+        "P04141": 0.1502,
+        "P04925": 0.1465,
+        "P05798": 0.1612,
+        "P07107": 0.1441,
+        "P08505": 0.146,
+        "P09919": 0.1485,
+        "P0A3D9": 0.1478,
+        "P0A7Y4": 0.1724,
+        "P0A877": 0.1038,
+        "P0AA25": 0.1448,
+        "P22069": 0.1413,
+        "P23657": 0.1477,
+        "P61626": 0.124,
+        "P61823": 0.1463,
+        "P62593": 0.139,
+        "Q9H334": 0.1442
+      },
+      "flip_auroc": 0.5532246879334257,
+      "flip_pos": 20,
+      "flip_mutations": 14,
+      "flip_proteins": 11,
+      "strata_method": {
+        "GdnHCl": {
+          "n": 369,
+          "rho": -0.1378974649861782
+        },
+        "Thermal": {
+          "n": 331,
+          "rho": 0.14172249260851294
+        },
+        "Urea": {
+          "n": 41,
+          "rho": 0.3044771274087147
+        }
+      },
+      "s3_mutation_ols_n": 127,
+      "s3_mutation_ols_rho": 0.35242475283930036,
+      "s3_mutation_ols_proteins": 20
+    },
+    "h3_esm_if1": {
+      "n_pairs": 741,
+      "n_mutations": 351,
+      "n_proteins": 31,
+      "rho_beta_base": NaN,
+      "rho_beta_base_ci": [
+        NaN,
+        NaN
+      ],
+      "rho_beta_ridge": 0.2512403481498386,
+      "rho_beta_ridge_ci": [
+        -0.0429046397113388,
+        0.4402337704673813
+      ],
+      "rho_ridge_ci_mutation": [
+        0.11965812308593152,
+        0.3576183508310273
+      ],
+      "rho_ridge_without_P00644": 0.2564364601906412,
+      "n_without_P00644": 439,
+      "rho_mutation_weighted": 0.020065424748038154,
+      "perm_p": 0.0001999600079984003,
+      "perm_null_median": -0.003557855113451967,
+      "lopo_min": 0.15404116267216555,
+      "lopo_max": 0.28382277100264464,
+      "lopo_sign_flip": false,
+      "lopo": {
+        "P00004": 0.2504,
+        "P00044": 0.2533,
+        "P00644": 0.2564,
+        "P00648": 0.2516,
+        "P00651": 0.2438,
+        "P00720": 0.154,
+        "P00974": 0.2497,
+        "P01006": 0.2424,
+        "P01051": 0.249,
+        "P01053": 0.2484,
+        "P01236": 0.2517,
+        "P02185": 0.2502,
+        "P02417": 0.2494,
+        "P02640": 0.2509,
+        "P03040": 0.2507,
+        "P04141": 0.2556,
+        "P04925": 0.2537,
+        "P05798": 0.2693,
+        "P07107": 0.2487,
+        "P08505": 0.2509,
+        "P09919": 0.2545,
+        "P0A3D9": 0.2525,
+        "P0A7Y4": 0.2838,
+        "P0A877": 0.2102,
+        "P0AA25": 0.2494,
+        "P22069": 0.2451,
+        "P23657": 0.2519,
+        "P61626": 0.2332,
+        "P61823": 0.2513,
+        "P62593": 0.245,
+        "Q9H334": 0.2495
+      },
+      "flip_auroc": 0.6095353675450763,
+      "flip_pos": 20,
+      "flip_mutations": 14,
+      "flip_proteins": 11,
+      "strata_method": {
+        "GdnHCl": {
+          "n": 369,
+          "rho": -0.013085905561622427
+        },
+        "Thermal": {
+          "n": 331,
+          "rho": 0.15888567631057113
+        },
+        "Urea": {
+          "n": 41,
+          "rho": 0.3998086241692707
+        }
+      },
+      "s3_mutation_ols_n": 127,
+      "s3_mutation_ols_rho": 0.42175027462648906,
+      "s3_mutation_ols_proteins": 20
+    },
+    "h3_thermompnn": {
+      "n_pairs": 741,
+      "n_mutations": 351,
+      "n_proteins": 31,
+      "rho_beta_base": NaN,
+      "rho_beta_base_ci": [
+        NaN,
+        NaN
+      ],
+      "rho_beta_ridge": 0.17258170962845856,
+      "rho_beta_ridge_ci": [
+        -0.02053171770526298,
+        0.4179444520191435
+      ],
+      "rho_ridge_ci_mutation": [
+        0.08869058767082845,
+        0.24805440931966596
+      ],
+      "rho_ridge_without_P00644": 0.2461916194193761,
+      "n_without_P00644": 439,
+      "rho_mutation_weighted": 0.07045013548888368,
+      "perm_p": 0.0001999600079984003,
+      "perm_null_median": 0.0013018081905102974,
+      "lopo_min": 0.11379516432768094,
+      "lopo_max": 0.2461916194193761,
+      "lopo_sign_flip": false,
+      "lopo": {
+        "P00004": 0.172,
+        "P00044": 0.1758,
+        "P00644": 0.2462,
+        "P00648": 0.1775,
+        "P00651": 0.1766,
+        "P00720": 0.1138,
+        "P00974": 0.1714,
+        "P01006": 0.1685,
+        "P01051": 0.1716,
+        "P01053": 0.1713,
+        "P01236": 0.1745,
+        "P02185": 0.1739,
+        "P02417": 0.1705,
+        "P02640": 0.1722,
+        "P03040": 0.1718,
+        "P04141": 0.1768,
+        "P04925": 0.1768,
+        "P05798": 0.182,
+        "P07107": 0.1723,
+        "P08505": 0.1724,
+        "P09919": 0.1752,
+        "P0A3D9": 0.1742,
+        "P0A7Y4": 0.1996,
+        "P0A877": 0.1184,
+        "P0AA25": 0.17,
+        "P22069": 0.1702,
+        "P23657": 0.1731,
+        "P61626": 0.155,
+        "P61823": 0.1729,
+        "P62593": 0.1655,
+        "Q9H334": 0.1707
+      },
+      "flip_auroc": 0.6703190013869625,
+      "flip_pos": 20,
+      "flip_mutations": 14,
+      "flip_proteins": 11,
+      "strata_method": {
+        "GdnHCl": {
+          "n": 369,
+          "rho": 0.07707055505182896
+        },
+        "Thermal": {
+          "n": 331,
+          "rho": 0.18120024125111045
+        },
+        "Urea": {
+          "n": 41,
+          "rho": 0.0952430630900917
+        }
+      },
+      "s3_mutation_ols_n": 125,
+      "s3_mutation_ols_rho": 0.4001069131068652,
+      "s3_mutation_ols_proteins": 20
+    }
+  },
+  "mutant_pka_ablation": {
+    "mutant_features": 979,
+    "arms": {
+      "0": {
+        "cv": "results/cv_predictions_arm0.tsv",
+        "eval": {
+          "h1": {
+            "thermompnn|extreme_ionizable": {
+              "n": 786,
+              "n_proteins": 66,
+              "base_r": 0.6584464486867316,
+              "base_rmse": 2.2470382359696472,
+              "ridge_r": 0.6065079057222098,
+              "ridge_rmse": 2.3394292830129766,
+              "dr_ridge": -0.05193854296452183,
+              "drmse_ridge": 0.09239104704332934,
+              "rel_rmse_gain_ridge": -0.04111681126042813,
+              "lgbm_r": 0.6506216396130118,
+              "lgbm_rmse": 2.2034658709701995,
+              "dr_ridge_ci": [
+                -0.07954867622211567,
+                0.005255310370271025
+              ]
+            },
+            "thermompnn|neutral_nonionizable": {
+              "n": 1784,
+              "n_proteins": 122,
+              "base_r": 0.4361430379539099,
+              "base_rmse": 1.7439546232351608,
+              "ridge_r": 0.4361430379539099,
+              "ridge_rmse": 1.7439546232351608,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.44381623550407223,
+              "lgbm_rmse": 1.7346864083635596,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "esm_if1|extreme_ionizable": {
+              "n": 825,
+              "n_proteins": 72,
+              "base_r": 0.47582640884159216,
+              "base_rmse": 2.5370305321169306,
+              "ridge_r": 0.40346255248007773,
+              "ridge_rmse": 2.613054828083868,
+              "dr_ridge": -0.07236385636151443,
+              "drmse_ridge": 0.0760242959669375,
+              "rel_rmse_gain_ridge": -0.029965857724030563,
+              "lgbm_r": 0.5445221346854472,
+              "lgbm_rmse": 2.409199268919435,
+              "dr_ridge_ci": [
+                -0.11057836278662177,
+                0.046677441653234786
+              ]
+            },
+            "esm_if1|neutral_nonionizable": {
+              "n": 1836,
+              "n_proteins": 127,
+              "base_r": 0.2899960345696363,
+              "base_rmse": 1.8845589262700286,
+              "ridge_r": 0.2899960345696363,
+              "ridge_rmse": 1.8845589262700286,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.29753407220444805,
+              "lgbm_rmse": 1.8773309306208714,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "esm2|extreme_ionizable": {
+              "n": 836,
+              "n_proteins": 73,
+              "base_r": 0.1276360310811413,
+              "base_rmse": 2.8122587762251863,
+              "ridge_r": 0.13265049947619287,
+              "ridge_rmse": 2.918098707160183,
+              "dr_ridge": 0.005014468395051569,
+              "drmse_ridge": 0.10583993093499666,
+              "rel_rmse_gain_ridge": -0.03763520335673467,
+              "lgbm_r": 0.4234554773424315,
+              "lgbm_rmse": 2.6088252040776236,
+              "dr_ridge_ci": [
+                -0.09418153039933637,
+                0.09811813035618427
+              ]
+            },
+            "esm2|neutral_nonionizable": {
+              "n": 1884,
+              "n_proteins": 127,
+              "base_r": 0.19116470382988696,
+              "base_rmse": 1.9098203850289983,
+              "ridge_r": 0.19116470382988696,
+              "ridge_rmse": 1.9098203850289983,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.20143619936101584,
+              "lgbm_rmse": 1.8924730069603035,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "h3": {
+            "thermompnn": {
+              "n_pairs": 741,
+              "rho_ridge": 0.17258170962845856,
+              "rho_ridge_ci": [
+                -0.025330852049854916,
+                0.4108181668545767
+              ],
+              "rho_without_P00644": 0.2461916194193761,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.1126777184198318,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.33268016122104427,
+              "rho_mutation_weighted": 0.07045013548888368
+            },
+            "esm_if1": {
+              "n_pairs": 741,
+              "rho_ridge": 0.2512403481498386,
+              "rho_ridge_ci": [
+                -0.050775102772864754,
+                0.4357394891100412
+              ],
+              "rho_without_P00644": 0.2564364601906412,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.10564199779473013,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.3257991347614475,
+              "rho_mutation_weighted": 0.020065424748038154
+            },
+            "esm2": {
+              "n_pairs": 741,
+              "rho_ridge": 0.14630317051882719,
+              "rho_ridge_ci": [
+                -0.17723136183163965,
+                0.3887770119069138
+              ],
+              "rho_without_P00644": 0.21104087181004624,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.03291838176678672,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.26360301351117876,
+              "rho_mutation_weighted": -0.05363210572030542
+            }
+          },
+          "neutral_ionizable": {
+            "thermompnn": {
+              "n": 1739,
+              "delta_r": -0.06698943500033366
+            },
+            "esm_if1": {
+              "n": 1825,
+              "delta_r": -0.05877415289680682
+            },
+            "esm2": {
+              "n": 1877,
+              "delta_r": 0.015595068478484325
+            }
+          },
+          "within": {
+            "thermompnn": {
+              "full": {
+                "n_obs": 466,
+                "r": 0.2415870868651902
+              },
+              "without_snase": {
+                "n_obs": 302,
+                "r": 0.11421095887170019
+              }
+            },
+            "esm_if1": {
+              "full": {
+                "n_obs": 470,
+                "r": 0.2078442468683324
+              },
+              "without_snase": {
+                "n_obs": 306,
+                "r": 0.11976469568729095
+              }
+            },
+            "esm2": {
+              "full": {
+                "n_obs": 470,
+                "r": 0.1561685575215458
+              },
+              "without_snase": {
+                "n_obs": 306,
+                "r": 0.07570990477380941
+              }
+            }
+          },
+          "within_matched": {
+            "thermompnn": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.29361257137809926
+            },
+            "esm_if1": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.25556698341021744
+            },
+            "esm2": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.20467104705082106
+            }
+          }
+        },
+        "probe": {
+          "cv": {
+            "n": 530,
+            "rho": -0.29877427853835825
+          },
+          "without_snase": {
+            "n": 238,
+            "rho": 0.16486152878021837
+          },
+          "lopo": {
+            "n": 530,
+            "rho": -0.32208718677553655
+          }
+        }
+      },
+      "1": {
+        "cv": "results/cv_predictions_arm1.tsv",
+        "eval": {
+          "h1": {
+            "thermompnn|extreme_ionizable": {
+              "n": 786,
+              "n_proteins": 66,
+              "base_r": 0.6584464486867316,
+              "base_rmse": 2.2470382359696472,
+              "ridge_r": 0.5995619406627429,
+              "ridge_rmse": 2.3657508959652604,
+              "dr_ridge": -0.0588845080239887,
+              "drmse_ridge": 0.1187126599956132,
+              "rel_rmse_gain_ridge": -0.052830725394570795,
+              "lgbm_r": 0.6434155113759821,
+              "lgbm_rmse": 2.226999807691803,
+              "dr_ridge_ci": [
+                -0.07988346933615495,
+                -0.0035326800406346136
+              ]
+            },
+            "thermompnn|neutral_nonionizable": {
+              "n": 1784,
+              "n_proteins": 122,
+              "base_r": 0.4361430379539099,
+              "base_rmse": 1.7439546232351608,
+              "ridge_r": 0.4361430379539099,
+              "ridge_rmse": 1.7439546232351608,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.44386493262967286,
+              "lgbm_rmse": 1.7346223029086612,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "esm_if1|extreme_ionizable": {
+              "n": 825,
+              "n_proteins": 72,
+              "base_r": 0.47582640884159216,
+              "base_rmse": 2.5370305321169306,
+              "ridge_r": 0.42333727629028395,
+              "ridge_rmse": 2.590494817485993,
+              "dr_ridge": -0.052489132551308215,
+              "drmse_ridge": 0.05346428536906256,
+              "rel_rmse_gain_ridge": -0.021073567973362652,
+              "lgbm_r": 0.5311428589236301,
+              "lgbm_rmse": 2.424268260847296,
+              "dr_ridge_ci": [
+                -0.08511057730302117,
+                0.04044576331085683
+              ]
+            },
+            "esm_if1|neutral_nonionizable": {
+              "n": 1836,
+              "n_proteins": 127,
+              "base_r": 0.2899960345696363,
+              "base_rmse": 1.8845589262700286,
+              "ridge_r": 0.2899960345696363,
+              "ridge_rmse": 1.8845589262700286,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.29745928749854733,
+              "lgbm_rmse": 1.877418038447853,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "esm2|extreme_ionizable": {
+              "n": 836,
+              "n_proteins": 73,
+              "base_r": 0.1276360310811413,
+              "base_rmse": 2.8122587762251863,
+              "ridge_r": 0.15171893134392275,
+              "ridge_rmse": 2.902252970868154,
+              "dr_ridge": 0.024082900262781454,
+              "drmse_ridge": 0.08999419464296787,
+              "rel_rmse_gain_ridge": -0.0320006805219271,
+              "lgbm_r": 0.4643012603921637,
+              "lgbm_rmse": 2.5235934568919656,
+              "dr_ridge_ci": [
+                -0.06613220567795866,
+                0.09579223435290722
+              ]
+            },
+            "esm2|neutral_nonionizable": {
+              "n": 1884,
+              "n_proteins": 127,
+              "base_r": 0.19116470382988696,
+              "base_rmse": 1.9098203850289983,
+              "ridge_r": 0.19116470382988696,
+              "ridge_rmse": 1.9098203850289983,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.20164098563844393,
+              "lgbm_rmse": 1.8923000721691352,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "h3": {
+            "thermompnn": {
+              "n_pairs": 741,
+              "rho_ridge": -0.10916161915854199,
+              "rho_ridge_ci": [
+                -0.22413422151883763,
+                0.35621921477613133
+              ],
+              "rho_without_P00644": 0.18070868663937967,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": -0.024212004968318237,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.29817015411741404,
+              "rho_mutation_weighted": 0.06382330497054216
+            },
+            "esm_if1": {
+              "n_pairs": 741,
+              "rho_ridge": 0.06398591646073568,
+              "rho_ridge_ci": [
+                -0.13915372308483825,
+                0.43869209383855967
+              ],
+              "rho_without_P00644": 0.26426670559562837,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.07084211540364088,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.33377578628685545,
+              "rho_mutation_weighted": 0.0255925903735926
+            },
+            "esm2": {
+              "n_pairs": 741,
+              "rho_ridge": 0.06422939537103534,
+              "rho_ridge_ci": [
+                -0.16646569751359686,
+                0.44402001176807154
+              ],
+              "rho_without_P00644": 0.2704934049392271,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.048886736986493796,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.3196761876165423,
+              "rho_mutation_weighted": 0.028498704401478357
+            }
+          },
+          "neutral_ionizable": {
+            "thermompnn": {
+              "n": 1739,
+              "delta_r": -0.057129448854076725
+            },
+            "esm_if1": {
+              "n": 1825,
+              "delta_r": -0.051553648784471606
+            },
+            "esm2": {
+              "n": 1877,
+              "delta_r": 0.014409048688153708
+            }
+          },
+          "within": {
+            "thermompnn": {
+              "full": {
+                "n_obs": 466,
+                "r": -0.1337090205580696
+              },
+              "without_snase": {
+                "n_obs": 302,
+                "r": 0.08805678384578174
+              }
+            },
+            "esm_if1": {
+              "full": {
+                "n_obs": 470,
+                "r": 0.09335885629319383
+              },
+              "without_snase": {
+                "n_obs": 306,
+                "r": 0.12279685326785074
+              }
+            },
+            "esm2": {
+              "full": {
+                "n_obs": 470,
+                "r": 0.08525093141527797
+              },
+              "without_snase": {
+                "n_obs": 306,
+                "r": 0.10753682731894142
+              }
+            }
+          },
+          "within_matched": {
+            "thermompnn": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": -0.300143064002354
+            },
+            "esm_if1": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.11563341465227618
+            },
+            "esm2": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.11185514021884824
+            }
+          }
+        },
+        "probe": {
+          "cv": {
+            "n": 530,
+            "rho": -0.07553756762210352
+          },
+          "without_snase": {
+            "n": 238,
+            "rho": 0.04332156358032972
+          },
+          "lopo": {
+            "n": 530,
+            "rho": -0.08688575672591287
+          }
+        }
+      },
+      "2": {
+        "cv": "results/cv_predictions_arm2.tsv",
+        "eval": {
+          "h1": {
+            "thermompnn|extreme_ionizable": {
+              "n": 786,
+              "n_proteins": 66,
+              "base_r": 0.6584464486867316,
+              "base_rmse": 2.2470382359696472,
+              "ridge_r": 0.5995248708455322,
+              "ridge_rmse": 2.3648236063299977,
+              "dr_ridge": -0.058921577841199446,
+              "drmse_ridge": 0.11778537036035042,
+              "rel_rmse_gain_ridge": -0.052418053451379475,
+              "lgbm_r": 0.6448601149061619,
+              "lgbm_rmse": 2.213456606623289,
+              "dr_ridge_ci": [
+                -0.08043889580678627,
+                -0.0024259930689347845
+              ]
+            },
+            "thermompnn|neutral_nonionizable": {
+              "n": 1784,
+              "n_proteins": 122,
+              "base_r": 0.4361430379539099,
+              "base_rmse": 1.7439546232351608,
+              "ridge_r": 0.4361430379539099,
+              "ridge_rmse": 1.7439546232351608,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.44352488527675205,
+              "lgbm_rmse": 1.7350130148059184,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "esm_if1|extreme_ionizable": {
+              "n": 825,
+              "n_proteins": 72,
+              "base_r": 0.47582640884159216,
+              "base_rmse": 2.5370305321169306,
+              "ridge_r": 0.4268107101725037,
+              "ridge_rmse": 2.5853089693824596,
+              "dr_ridge": -0.04901569866908845,
+              "drmse_ridge": 0.04827843726552894,
+              "rel_rmse_gain_ridge": -0.01902950581570053,
+              "lgbm_r": 0.5693147341171408,
+              "lgbm_rmse": 2.336674857286627,
+              "dr_ridge_ci": [
+                -0.08220759790646856,
+                0.04188316898010492
+              ]
+            },
+            "esm_if1|neutral_nonionizable": {
+              "n": 1836,
+              "n_proteins": 127,
+              "base_r": 0.2899960345696363,
+              "base_rmse": 1.8845589262700286,
+              "ridge_r": 0.2899960345696363,
+              "ridge_rmse": 1.8845589262700286,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.29771483410859767,
+              "lgbm_rmse": 1.8772202340913693,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "esm2|extreme_ionizable": {
+              "n": 836,
+              "n_proteins": 73,
+              "base_r": 0.1276360310811413,
+              "base_rmse": 2.8122587762251863,
+              "ridge_r": 0.15817906088077383,
+              "ridge_rmse": 2.8974849336626742,
+              "dr_ridge": 0.030543029799632526,
+              "drmse_ridge": 0.08522615743748796,
+              "rel_rmse_gain_ridge": -0.030305232988510598,
+              "lgbm_r": 0.48088959034159445,
+              "lgbm_rmse": 2.5016353713068944,
+              "dr_ridge_ci": [
+                -0.05717110655636386,
+                0.09817405275600982
+              ]
+            },
+            "esm2|neutral_nonionizable": {
+              "n": 1884,
+              "n_proteins": 127,
+              "base_r": 0.19116470382988696,
+              "base_rmse": 1.9098203850289983,
+              "ridge_r": 0.19116470382988696,
+              "ridge_rmse": 1.9098203850289983,
+              "dr_ridge": 0.0,
+              "drmse_ridge": 0.0,
+              "rel_rmse_gain_ridge": 0.0,
+              "lgbm_r": 0.2014653038963412,
+              "lgbm_rmse": 1.8923542177185124,
+              "dr_ridge_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "h3": {
+            "thermompnn": {
+              "n_pairs": 741,
+              "rho_ridge": -0.12235927436266542,
+              "rho_ridge_ci": [
+                -0.23316385123886857,
+                0.3658655317674918
+              ],
+              "rho_without_P00644": 0.19779739864324739,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": -0.032959677827937704,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.29915468168121195,
+              "rho_mutation_weighted": 0.05695782012883158
+            },
+            "esm_if1": {
+              "n_pairs": 741,
+              "rho_ridge": 0.05268535178136927,
+              "rho_ridge_ci": [
+                -0.14590333405532122,
+                0.41883322924874866
+              ],
+              "rho_without_P00644": 0.2433833220389015,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.05835695372023084,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.32296013216225383,
+              "rho_mutation_weighted": 0.0067219125439449716
+            },
+            "esm2": {
+              "n_pairs": 741,
+              "rho_ridge": 0.042176298167758565,
+              "rho_ridge_ci": [
+                -0.18663799847922505,
+                0.41297036365306034
+              ],
+              "rho_without_P00644": 0.24691691169818414,
+              "n_without_P00644": 439,
+              "n_ionizable_pairs": 528,
+              "rho_ionizable": 0.03280468938637131,
+              "n_ionizable_without_P00644": 236,
+              "rho_ionizable_without_P00644": 0.30890652580184924,
+              "rho_mutation_weighted": 0.004975949692165548
+            }
+          },
+          "neutral_ionizable": {
+            "thermompnn": {
+              "n": 1739,
+              "delta_r": -0.0550972664802043
+            },
+            "esm_if1": {
+              "n": 1825,
+              "delta_r": -0.04747720284924484
+            },
+            "esm2": {
+              "n": 1877,
+              "delta_r": 0.015561889066472934
+            }
+          },
+          "within": {
+            "thermompnn": {
+              "full": {
+                "n_obs": 466,
+                "r": -0.15630365445156189
+              },
+              "without_snase": {
+                "n_obs": 302,
+                "r": 0.08558885862447184
+              }
+            },
+            "esm_if1": {
+              "full": {
+                "n_obs": 470,
+                "r": 0.08292870720925281
+              },
+              "without_snase": {
+                "n_obs": 306,
+                "r": 0.12027179654377602
+              }
+            },
+            "esm2": {
+              "full": {
+                "n_obs": 470,
+                "r": 0.0743345789769671
+              },
+              "without_snase": {
+                "n_obs": 306,
+                "r": 0.10719159528949615
+              }
+            }
+          },
+          "within_matched": {
+            "thermompnn": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": -0.32823192946721774
+            },
+            "esm_if1": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.10110736650782896
+            },
+            "esm2": {
+              "n_obs": 298,
+              "n_groups": 581,
+              "r": 0.09482313495572962
+            }
+          }
+        },
+        "probe": {
+          "cv": {
+            "n": 530,
+            "rho": -0.08339612368870274
+          },
+          "without_snase": {
+            "n": 238,
+            "rho": 0.06228465254201008
+          },
+          "lopo": {
+            "n": 530,
+            "rho": -0.09510091350987923
+          }
+        }
+      }
+    },
+    "arm0_reproduction": {
+      "arm0_delta_r": -0.05193854296452183,
+      "frozen_delta_r": -0.05193854296452183,
+      "abs_diff": 0.0,
+      "reproduced_to_1e_6": true,
+      "arm0_n": 786
+    }
+  },
+  "tableS13": {
+    "table": "S13",
+    "title": "Mutant-state PROPKA3 pKa ablation",
+    "columns": [
+      "model",
+      "pka_mt",
+      "rsa",
+      "dr_t",
+      "dr_i",
+      "dr_e",
+      "dur_t",
+      "rho_ion",
+      "rho_ion_wo",
+      "within",
+      "paired_diff",
+      "paired_diff_wo"
+    ],
+    "rows": [
+      {
+        "model": "WT-only baseline",
+        "pka_mt": "model compound",
+        "rsa": "WT",
+        "dr_t": -0.05193854296452183,
+        "dr_i": -0.07236385636151443,
+        "dr_e": 0.005014468395051569,
+        "dur_t": -0.06698943500033366,
+        "rho_ion": 0.1126777184198318,
+        "rho_ion_wo": 0.33268016122104427,
+        "within": 0.2415870868651902,
+        "paired_diff": -0.29877427853835825,
+        "paired_diff_wo": 0.16486152878021837
+      },
+      {
+        "model": "Mutant-state pKa",
+        "pka_mt": "mutant PROPKA3",
+        "rsa": "WT",
+        "dr_t": -0.0588845080239887,
+        "dr_i": -0.052489132551308215,
+        "dr_e": 0.024082900262781454,
+        "dur_t": -0.057129448854076725,
+        "rho_ion": -0.024212004968318237,
+        "rho_ion_wo": 0.29817015411741404,
+        "within": -0.1337090205580696,
+        "paired_diff": -0.07553756762210352,
+        "paired_diff_wo": 0.04332156358032972
+      },
+      {
+        "model": "Mutant-state pKa + RSA",
+        "pka_mt": "mutant PROPKA3",
+        "rsa": "mutant",
+        "dr_t": -0.058921577841199446,
+        "dr_i": -0.04901569866908845,
+        "dr_e": 0.030543029799632526,
+        "dur_t": -0.0550972664802043,
+        "rho_ion": -0.032959677827937704,
+        "rho_ion_wo": 0.29915468168121195,
+        "within": -0.15630365445156189,
+        "paired_diff": -0.08339612368870274,
+        "paired_diff_wo": 0.06228465254201008
+      }
+    ],
+    "notes": [
+      "The WT-only baseline is used in the main text.",
+      "The mutant-pKa model replaces the model-compound pKa of the mutant residue with PROPKA3 on the FoldX pH-7 mutant model.",
+      "The mutant-pKa+RSA model additionally replaces the WT site RSA with the mutant-residue RSA.",
+      "dr = extreme-pH change in r (ridge minus base); negative values indicate pH degradation.",
+      "rho_ion = cross-pH Spearman rho for ionizable mutations; paired_diff = paired-difference Ridge correlation."
+    ]
+  },
+  "foldx_matched": {
+    "h1": {
+      "thermompnn": {
+        "n": 772,
+        "r_foldx": 0.5812278158086416,
+        "r_base": 0.6658596733466323,
+        "r_ridge": 0.6166659112420453
+      },
+      "esm_if1": {
+        "n": 772,
+        "r_foldx": 0.5812278158086416,
+        "r_base": 0.49123757228076126,
+        "r_ridge": 0.4272421857961929
+      },
+      "esm2": {
+        "n": 772,
+        "r_foldx": 0.5812278158086416,
+        "r_base": 0.13471997146674775,
+        "r_ridge": 0.14510502334550346
+      }
+    },
+    "h3": {
+      "foldx": {
+        "n": 492,
+        "rho": 0.19399147721872173
+      },
+      "thermompnn": {
+        "n": 492,
+        "rho_ridge": 0.06935672984568055,
+        "rho_ridge_ci": [
+          -0.1266815382197061,
+          0.47298948321980766
+        ]
+      },
+      "esm_if1": {
+        "n": 492,
+        "rho_ridge": 0.04949785097380809,
+        "rho_ridge_ci": [
+          -0.24827307215286032,
+          0.49465129357185006
+        ]
+      },
+      "esm2": {
+        "n": 492,
+        "rho_ridge": -0.03000888833572798,
+        "rho_ridge_ci": [
+          -0.35842358065549496,
+          0.45585511746614293
+        ]
+      }
+    },
+    "within": {
+      "thermompnn": {
+        "n": 298,
+        "groups": 107,
+        "r_foldx": 0.2877477580787376,
+        "r_ridge": 0.29361257137809926,
+        "r_ridge_ci": [
+          -0.1407973452413937,
+          0.5719324419679908
+        ],
+        "n_without_P00644": 183,
+        "groups_without_P00644": 81,
+        "r_foldx_without_P00644": 0.2686338522614872,
+        "r_ridge_without_P00644": 0.03603547594822761,
+        "r_ridge_without_P00644_ci": [
+          -0.22826016934503462,
+          0.29894853054627873
+        ]
+      },
+      "esm_if1": {
+        "n": 298,
+        "groups": 107,
+        "r_foldx": 0.2877477580787376,
+        "r_ridge": 0.25556698341021744,
+        "r_ridge_ci": [
+          -0.1771535888098263,
+          0.5167677905465315
+        ],
+        "n_without_P00644": 183,
+        "groups_without_P00644": 81,
+        "r_foldx_without_P00644": 0.2686338522614872,
+        "r_ridge_without_P00644": 0.07926472664853408,
+        "r_ridge_without_P00644_ci": [
+          -0.32159196712615945,
+          0.4349755374159012
+        ]
+      },
+      "esm2": {
+        "n": 298,
+        "groups": 107,
+        "r_foldx": 0.2877477580787376,
+        "r_ridge": 0.20467104705082106,
+        "r_ridge_ci": [
+          -0.20604979513529548,
+          0.49244122446989885
+        ],
+        "n_without_P00644": 183,
+        "groups_without_P00644": 81,
+        "r_foldx_without_P00644": 0.2686338522614872,
+        "r_ridge_without_P00644": 0.04123156463151658,
+        "r_ridge_without_P00644_ci": [
+          -0.3467909261561975,
+          0.4036322736323468
+        ]
+      }
+    }
+  },
+  "probe_difference_target": {
+    "n_pairs": 530,
+    "by_alpha": {
+      "0.1": {
+        "n": 530,
+        "rho": -0.30127755554781543,
+        "rho_ci": [
+          -0.48584843272671474,
+          0.35576575483807504
+        ],
+        "n_without_SNase": 238,
+        "rho_without_SNase": 0.1619875510738329,
+        "rho_without_SNase_ci": [
+          -0.25098655443408097,
+          0.4310686172251826
+        ],
+        "n_SNase": 292
+      },
+      "1.0": {
+        "n": 530,
+        "rho": -0.29877427853835825,
+        "rho_ci": [
+          -0.48529252811290907,
+          0.35845481597418777
+        ],
+        "n_without_SNase": 238,
+        "rho_without_SNase": 0.16486152878021837,
+        "rho_without_SNase_ci": [
+          -0.24686328227595924,
+          0.43082162034849486
+        ],
+        "n_SNase": 292
+      },
+      "10.0": {
+        "n": 530,
+        "rho": -0.291137371268889,
+        "rho_ci": [
+          -0.4751519315157281,
+          0.3551080878031842
+        ],
+        "n_without_SNase": 238,
+        "rho_without_SNase": 0.1720638344356723,
+        "rho_without_SNase_ci": [
+          -0.22915687565690684,
+          0.428569560721089
+        ],
+        "n_SNase": 292
+      }
+    }
+  },
+  "revision_checks": {
+    "noise_dedup": {
+      "conditions_with_independent_replicates": 1575,
+      "median_within_condition_sd": 0.21213203435596428,
+      "iqr_within_condition_sd": [
+        0.06717514421272192,
+        0.6427804056276245
+      ],
+      "fraction_zero_sd": 0.10222222222222223,
+      "mutations_with_span": 605,
+      "median_abs_between_ph_change": 0.5999999999999999,
+      "iqr_abs_between_ph_change": [
+        0.2,
+        1.4
+      ],
+      "ratio_change_to_noise": 2.828427124746189,
+      "two_point_noise": 0.30000000000000004
+    },
+    "neutral_ionizable": {
+      "thermompnn": {
+        "n": 1739,
+        "r_base": 0.465311753794008,
+        "r_ridge": 0.39832231879367436,
+        "delta_r": -0.06698943500033366,
+        "rmse_base": 1.9109720392724598,
+        "rmse_ridge": 2.0115275487858257
+      },
+      "esm_if1": {
+        "n": 1825,
+        "r_base": 0.35923727980303066,
+        "r_ridge": 0.30046312690622384,
+        "delta_r": -0.05877415289680682,
+        "rmse_base": 2.0153423537132853,
+        "rmse_ridge": 2.098879854345487
+      },
+      "esm2": {
+        "n": 1877,
+        "r_base": 0.09883015185238447,
+        "r_ridge": 0.1144252203308688,
+        "delta_r": 0.015595068478484325,
+        "rmse_base": 2.2370661382660795,
+        "rmse_ridge": 2.319968449333157
+      }
+    },
+    "oracle": {
+      "thermompnn": {
+        "n": 278,
+        "r_base": 0.7174061860125023,
+        "r_oracle": 0.5174384589366632,
+        "delta_r": -0.1999677270758391,
+        "delta_r_ci": [
+          -0.2859549159394938,
+          0.1490032754231027
+        ],
+        "n_without_SNase": 114,
+        "delta_r_without_SNase": -0.06603094766875522
+      },
+      "esm_if1": {
+        "n": 278,
+        "r_base": 0.5371725674574817,
+        "r_oracle": 0.29575006966687856,
+        "delta_r": -0.2414224977906031,
+        "delta_r_ci": [
+          -0.3390126191945656,
+          0.21337069074905995
+        ],
+        "n_without_SNase": 114,
+        "delta_r_without_SNase": -0.06839576591887594
+      },
+      "esm2": {
+        "n": 278,
+        "r_base": -0.026872097939115564,
+        "r_oracle": 0.06929890845099079,
+        "delta_r": 0.09617100639010635,
+        "delta_r_ci": [
+          -0.21574560487151714,
+          0.3797950887415846
+        ],
+        "n_without_SNase": 114,
+        "delta_r_without_SNase": 0.10859110452947682
+      }
+    },
+    "pair_rho_ionizable": {
+      "thermompnn": {
+        "n_all_pairs": 741,
+        "n_ionizable_pairs": 528,
+        "rho_all": 0.17258170962845856,
+        "rho_ionizable": 0.1126777184198318,
+        "rho_ionizable_ci": [
+          -0.10474061546192927,
+          0.4791900225797142
+        ],
+        "n_ionizable_mutations": 227,
+        "rho_ionizable_mutation_weighted": 0.12804408488072613,
+        "rho_ionizable_mutation_weighted_ci": [
+          -0.15151991254313388,
+          0.47362031725776754
+        ]
+      },
+      "esm_if1": {
+        "n_all_pairs": 741,
+        "n_ionizable_pairs": 528,
+        "rho_all": 0.2512403481498386,
+        "rho_ionizable": 0.10564199779473013,
+        "rho_ionizable_ci": [
+          -0.2155019547849866,
+          0.48732380720882157
+        ],
+        "n_ionizable_mutations": 227,
+        "rho_ionizable_mutation_weighted": 0.05994051430767582,
+        "rho_ionizable_mutation_weighted_ci": [
+          -0.269533254677714,
+          0.42022125159503904
+        ]
+      },
+      "esm2": {
+        "n_all_pairs": 741,
+        "n_ionizable_pairs": 528,
+        "rho_all": 0.14630317051882719,
+        "rho_ionizable": 0.03291838176678672,
+        "rho_ionizable_ci": [
+          -0.3249092651515256,
+          0.4484747538416508
+        ],
+        "n_ionizable_mutations": 227,
+        "rho_ionizable_mutation_weighted": -0.05879174993109032,
+        "rho_ionizable_mutation_weighted_ci": [
+          -0.43537027062210815,
+          0.36422933655204826
+        ]
+      }
+    },
+    "ph7zero_ablation": {
+      "thermompnn": {
+        "n": 786,
+        "r_base": 0.6584464486867316,
+        "r_ridge": 0.643159364701934,
+        "delta_r": -0.015287083984797611
+      },
+      "esm_if1": {
+        "n": 825,
+        "r_base": 0.47582640884159216,
+        "r_ridge": 0.42224613691687324,
+        "delta_r": -0.053580271924718925
+      },
+      "esm2": {
+        "n": 836,
+        "r_base": 0.1276360310811413,
+        "r_ridge": 0.11437743054728076,
+        "delta_r": -0.013258600533860534
+      }
+    },
+    "foldx_delta_rho": {
+      "n": 492,
+      "rho_foldx": 0.19399147721872173,
+      "rho_calib": 0.06935672984568055,
+      "delta_rho": 0.12463474737304119,
+      "delta_rho_ci": [
+        -0.24040055385887127,
+        0.371054682307107
+      ]
+    },
+    "ph_bins": {
+      "thermompnn": {
+        "pH < 4.0": {
+          "n": 221,
+          "delta_r": -0.007084304711497569
+        },
+        "4.0 <= pH < 5.5": {
+          "n": 240,
+          "delta_r": -0.0362471388942015
+        },
+        "7.5 < pH <= 8.5": {
+          "n": 203,
+          "delta_r": -0.08708745522110373
+        },
+        "pH > 8.5": {
+          "n": 122,
+          "delta_r": -0.06250501570559763
+        }
+      },
+      "esm_if1": {
+        "pH < 4.0": {
+          "n": 224,
+          "delta_r": -0.11858939511529926
+        },
+        "4.0 <= pH < 5.5": {
+          "n": 258,
+          "delta_r": -0.03493930203736095
+        },
+        "7.5 < pH <= 8.5": {
+          "n": 218,
+          "delta_r": -0.07606698722052996
+        },
+        "pH > 8.5": {
+          "n": 125,
+          "delta_r": 0.0025255247182155993
+        }
+      },
+      "esm2": {
+        "pH < 4.0": {
+          "n": 224,
+          "delta_r": -0.07425118930948926
+        },
+        "4.0 <= pH < 5.5": {
+          "n": 269,
+          "delta_r": -0.03657797334536492
+        },
+        "7.5 < pH <= 8.5": {
+          "n": 218,
+          "delta_r": -0.03178648305430938
+        },
+        "pH > 8.5": {
+          "n": 125,
+          "delta_r": 0.13736642663110316
+        }
+      }
+    }
+  },
+  "alignment": {
+    "n_extreme": {
+      "geoddg": 772,
+      "foldx_matched": 772,
+      "equal": true
+    },
+    "h3_n_pairs": {
+      "geoddg": 492,
+      "foldx_matched": 492,
+      "equal": true
+    },
+    "within_n": {
+      "geoddg": 298,
+      "foldx_matched": 298,
+      "equal": true
+    },
+    "all_equal": true
+  },
+  "consistency": {
+    "arm0_delta_r": -0.05193854296452183,
+    "endpoint_delta_r": -0.05193854296452183,
+    "tableS13_arm0_dr": -0.05193854296452183,
+    "arm0_matches_endpoint": true,
+    "tableS13_matches_endpoint": true,
+    "foldx_manifest_568": true
+  },
+  "files": {
+    "cv_predictions.tsv": "c58ca48c67f47136",
+    "endpoints.json": "12c962271e795f4e",
+    "foldx_matched.json": "a10e7c9fbaba7841",
+    "geoddg_eval_foldx.json": "fe752173b2579881",
+    "tableS13.json": "6b3a16c34202c0b6"
+  }
+}

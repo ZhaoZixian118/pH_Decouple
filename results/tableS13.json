@@ -1,0 +1,69 @@
+{
+  "table": "S13",
+  "title": "Mutant-state PROPKA3 pKa ablation",
+  "columns": [
+    "model",
+    "pka_mt",
+    "rsa",
+    "dr_t",
+    "dr_i",
+    "dr_e",
+    "dur_t",
+    "rho_ion",
+    "rho_ion_wo",
+    "within",
+    "paired_diff",
+    "paired_diff_wo"
+  ],
+  "rows": [
+    {
+      "model": "WT-only baseline",
+      "pka_mt": "model compound",
+      "rsa": "WT",
+      "dr_t": -0.05193854296452183,
+      "dr_i": -0.07236385636151443,
+      "dr_e": 0.005014468395051569,
+      "dur_t": -0.06698943500033366,
+      "rho_ion": 0.1126777184198318,
+      "rho_ion_wo": 0.33268016122104427,
+      "within": 0.2415870868651902,
+      "paired_diff": -0.29877427853835825,
+      "paired_diff_wo": 0.16486152878021837
+    },
+    {
+      "model": "Mutant-state pKa",
+      "pka_mt": "mutant PROPKA3",
+      "rsa": "WT",
+      "dr_t": -0.0588845080239887,
+      "dr_i": -0.052489132551308215,
+      "dr_e": 0.024082900262781454,
+      "dur_t": -0.057129448854076725,
+      "rho_ion": -0.024212004968318237,
+      "rho_ion_wo": 0.29817015411741404,
+      "within": -0.1337090205580696,
+      "paired_diff": -0.07553756762210352,
+      "paired_diff_wo": 0.04332156358032972
+    },
+    {
+      "model": "Mutant-state pKa + RSA",
+      "pka_mt": "mutant PROPKA3",
+      "rsa": "mutant",
+      "dr_t": -0.058921577841199446,
+      "dr_i": -0.04901569866908845,
+      "dr_e": 0.030543029799632526,
+      "dur_t": -0.0550972664802043,
+      "rho_ion": -0.032959677827937704,
+      "rho_ion_wo": 0.29915468168121195,
+      "within": -0.15630365445156189,
+      "paired_diff": -0.08339612368870274,
+      "paired_diff_wo": 0.06228465254201008
+    }
+  ],
+  "notes": [
+    "The WT-only baseline is used in the main text.",
+    "The mutant-pKa model replaces the model-compound pKa of the mutant residue with PROPKA3 on the FoldX pH-7 mutant model.",
+    "The mutant-pKa+RSA model additionally replaces the WT site RSA with the mutant-residue RSA.",
+    "dr = extreme-pH change in r (ridge minus base); negative values indicate pH degradation.",
+    "rho_ion = cross-pH Spearman rho for ionizable mutations; paired_diff = paired-difference Ridge correlation."
+  ]
+}

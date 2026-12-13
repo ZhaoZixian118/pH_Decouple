@@ -1,0 +1,18 @@
+{
+  "conditions_with_replicates": 1575,
+  "median_within_condition_sd": 0.21213203435596428,
+  "iqr_within_condition_sd": [
+    0.06717514421272192,
+    0.6427804056276245
+  ],
+  "mutations_with_span": 605,
+  "median_abs_between_ph_change": 0.5999999999999999,
+  "iqr_abs_between_ph_change": [
+    0.2,
+    1.4
+  ],
+  "ratio_change_to_noise": 2.828427124746189,
+  "two_point_noise": 0.30000000000000004,
+  "fraction_zero_sd": 0.10222222222222223,
+  "note": "After collapsing exact publication-value duplicates and requiring the same wt/mt; matches code/90_revision_checks.py noise_dedup()."
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local data and third-party resources
+data/raw/
+data/structures/
+third_party/weights/
+third_party/foldx/
+work/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local build products
+*.aux
+*.log
+*.out

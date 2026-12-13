@@ -1,0 +1,9 @@
+{
+  "foldx_raw_mutations": 750,
+  "foldx_physical_mutations": 568,
+  "combined_ok": 568,
+  "collapsed_aliases": 182,
+  "alias_groups_with_multiple": 0,
+  "missing": 0,
+  "missing_examples": []
+}
