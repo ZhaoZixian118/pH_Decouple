@@ -1,5 +1,7 @@
 # Decoupling absolute ranking and pH sensitivity: electrostatic and benchmark requirements for protein stability prediction
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158683.svg)](https://doi.org/10.5281/zenodo.25158683)
+
 **pH-Decouple** is the public code and derived-data release for a pH-resolved
 protein-stability benchmark. It contains the harmonized measurement table, the
 core analysis scripts, the key result files, and the three main figures needed
@@ -147,9 +149,14 @@ their own terms; see `DATA_LICENSES.md`. Code is released under the MIT License.
 
 ## Citation
 
-The associated manuscript is under review. Citation details and a DOI will be
-added here upon publication. Until then, please cite this repository by its
-title and URL.
+The associated manuscript is under review. This release is archived on Zenodo:
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25158684](https://doi.org/10.5281/zenodo.25158684)
+- **Concept DOI (latest version):** [10.5281/zenodo.25158683](https://doi.org/10.5281/zenodo.25158683)
+- **GitHub release:** [v1.0.0](https://github.com/ZhaoZixian118/pH_Decouple/releases/tag/v1.0.0)
+
+Please cite the version DOI for reproducibility and the concept DOI for the
+latest archived version.
 
 ## Contributors
 
