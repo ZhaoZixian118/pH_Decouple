@@ -1,6 +1,6 @@
 {
   "version": "v14",
-  "generated_utc": "2026-12-13T14:42:06+00:00",
+  "generated_utc": "2026-12-15T17:14:54+00:00",
   "cv": {
     "rows": 6592,
     "predictions": 19149,
@@ -13,7 +13,7 @@
   },
   "mutant_structures": {
     "attempted": 985,
-    "built": 0,
+    "built": 981,
     "valid_features": 979
   },
   "cross_ph_pairs": 741,

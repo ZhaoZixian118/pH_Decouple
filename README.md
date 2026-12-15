@@ -1,4 +1,4 @@
-# Decoupling absolute ranking and pH sensitivity: electrostatic and benchmark requirements for protein stability prediction
+# Complementary deep learning and force fields enable two-stage pH-dependent protein stability prediction
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158683.svg)](https://doi.org/10.5281/zenodo.25158683)
 
@@ -10,7 +10,11 @@ to follow the argument.
 The central observation is simple: the accuracy with which a model ranks
 mutations at a fixed pH and the accuracy with which it follows the *change* in
 stability across pH are different targets. They can decouple even when both are
-measured on the same mutations.
+measured on the same mutations. A ~14-fold squared-scale separation between
+cross-pH stability shifts (0.60 kcal mol⁻¹) and baseline cross-mutation error
+(2.25 kcal mol⁻¹) explains why a two-stage workflow—uncalibrated Stage-1
+ranking plus native FoldX 5.1 Stage-2 directional filtering—avoids single-site
+pKa refitting and linear-fusion variance.
 
 <p align="center">
   <img src="figures/fig1_benchmark.png" width="88%" alt="Benchmark construction and protonation-linked stability">
@@ -41,32 +45,44 @@ Four modeling strategies are compared on the same mutations: static wild-type
 calibration, mutant-state pKa rebuilding, the native FoldX 5.1 force field, and
 the end-to-end pH-conditioned GeoDDG-3D network.
 
-Static calibration does not improve extreme-pH ranking for any of the three
-base models (ThermoMPNN, ESM-IF1, ESM-2): the pooled change in Pearson *r* is
-−0.052, −0.072, and +0.005, and every 95% confidence interval includes zero.
-Static and mutant-state calibration variants inflate extreme-pH RMSE by 1.9–5.3%.
+Uncalibrated 3D deep learning leads fixed-pH ranking: GeoDDG-3D reaches
+Pearson *r* = 0.807 overall (0.623 on the <30% sequence-identity subset), and
+uncalibrated ThermoMPNN reaches *r* = 0.658. Native FoldX 5.1 complements this
+ranking by uniquely recovering cross-protein pH directionality
+(Spearman ρ = 0.194; ρ = 0.338 without SNase) while compressing its amplitude
+2.5–4.6-fold. Scalar-pH GeoDDG-3D flattens the cross-pH response
+(ρ = 0.068; 11–43-fold amplitude compression). Keeping Stage-1 predictors
+uncalibrated therefore avoids post-hoc static and mutant-state single-site pKa
+tuning, which increases extreme-pH RMSE by 1.9–5.3%; the mutant-state pKa and
+pKa+RSA ablations lower ThermoMPNN extreme-pH Δr to −0.059 (protein-cluster
+95% CIs −0.080 to −0.004 and −0.080 to −0.002, excluding zero). Multi-point
+(k ≥ 3) titrations exhibit threefold higher within-mutation correlation than
+two-point series (ThermoMPNN 0.322 versus 0.107), setting a practical
+measurement standard for coupled-electrostatic models.
 
-FoldX 5.1 and GeoDDG-3D occupy different regions of the ranking–sensitivity
-plane. FoldX preserves the direction of the pH response across proteins
-(Spearman ρ = 0.194) while compressing its amplitude 2.5–4.6-fold. GeoDDG-3D
-reaches the highest absolute ranking (r = 0.807) but has a cross-pH slope
-correlation of only ρ = 0.068 and compresses amplitudes 11–43-fold.
+These conclusions apply to retrospective reversible monomeric folding; no
+prospective wet-lab titrations were performed. GeoDDG-3D shares ≥30% sequence
+identity with S8754 for 86.2% of structures (17 exact matches), FoldX 5.1
+compresses amplitudes 2.5–4.6-fold, and the k ≥ 3 stratification is
+observational.
 
 <p align="center">
-  <img src="figures/fig5_ranking_sensitivity.png" width="88%" alt="Ranking versus pH sensitivity for four modeling strategies">
+  <img src="figures/fig5_ranking_sensitivity.png" width="88%" alt="Complementary ranking and pH-slope regimes for four modeling strategies">
 </p>
 
-*Figure 5 | Absolute ranking and directional pH sensitivity are distinct
-targets. The upper-right target region remains unoccupied across all four
-strategies.*
+*Figure 5 | Complementary ranking and pH-slope regimes. No single model spans
+the upper-right target quadrant (r > 0.666, ρ > 0.25); native FoldX 5.1 retains
+directional sign with compressed amplitude while GeoDDG-3D is nearly flat
+across pH.*
 
 ## An energy-scale explanation
 
 The median within-mutation pH shift is 0.60 kcal mol⁻¹, while the cross-mutation
 prediction RMSE is 2.25 kcal mol⁻¹. The pH signal is therefore only 26.7% of the
 baseline error amplitude; in squared-energy terms it is 7.1% (about a 14-fold
-scale gap). A correction that introduces cross-protein error larger than the pH
-shift will lower global ranking even if it captures some pH direction.
+scale gap). This scale separation explains why two-stage screening avoids
+single-site post-hoc pKa refitting and linear score fusion while preserving
+Stage-1 ranking.
 
 <p align="center">
   <img src="figures/fig8_mechanism.png" width="88%" alt="Electrostatic coupling and energy-scale mismatch">
@@ -149,7 +165,9 @@ their own terms; see `DATA_LICENSES.md`. Code is released under the MIT License.
 
 ## Citation
 
-The associated manuscript is under review. This release is archived on Zenodo:
+This repository accompanies the manuscript *Complementary deep learning and
+force fields enable two-stage pH-dependent protein stability prediction*. The
+v1.0.0 snapshot is archived on Zenodo:
 
 - **Version DOI (v1.0.0):** [10.5281/zenodo.25158684](https://doi.org/10.5281/zenodo.25158684)
 - **Concept DOI (latest version):** [10.5281/zenodo.25158683](https://doi.org/10.5281/zenodo.25158683)
