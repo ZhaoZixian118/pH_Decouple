@@ -1,3 +1,6 @@
+# Core analysis environment. The released tables were produced with numpy 1.26 /
+# pandas 2.3 (the manuscript analysis environment); pandas 3.x can reorder
+# top-k ties in Experiment 1.
 numpy>=1.26
 scipy>=1.15
 pandas>=2.3
@@ -6,3 +9,4 @@ lightgbm>=4.7
 torch>=2.12
 biopython>=1.84
 fair-esm>=2.0
+matplotlib>=3.9

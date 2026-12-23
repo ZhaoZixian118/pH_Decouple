@@ -170,6 +170,73 @@ python code/98_combine_foldx_manifest.py
 `results/v14_DATA.json`; `97b_write_v14_ledger.py` writes the human-readable
 `NUMBERS_LEDGER.md`.
 
+## 11. Experiment 1 — simulated two-stage screening enrichment
+
+`code/exp1/run_exp1_enrichment.py` builds the paired extreme-pH / neutral-pH
+tables (Paired-469, Cross-pH-306, Strict-272), evaluates top-10% and top-20%
+enrichment for the four strategies and sweeps the top-K Pareto curve. It reads
+only files released in this repository:
+
+```bash
+python code/exp1/run_exp1_enrichment.py \
+  --cv results/cv_predictions.tsv \
+  --fx results/foldx_raw_physical.tsv \
+  --outdir results/exp1
+```
+
+Outputs: `exp1_metrics_summary.tsv` (180 rows), `exp1_pareto_curve.tsv` (50
+rows) and `exp1_directional_check.tsv`. The released values were generated with
+pandas 2.3.3 / numpy 1.26.3 (the manuscript's analysis environment); top-k tie
+order can shift under pandas 3.x. `code/exp2/make_figS7.py` regenerates Figure
+S7 from `results/exp1/exp1_metrics_summary.tsv`.
+
+## 12. Experiment 2 — continuum Poisson–Boltzmann physical ladder
+
+The locked golden cohort (45 mutations / 220 points; 175 non-reference points:
+141 buried, 22 exposed, 12 control) and all released intermediate tables are in
+`data/exp2/` (see `data/exp2/README.md`). The tier metrics can be recomputed
+from the released tables:
+
+```bash
+python code/exp2/analyze_exp2.py --root . \
+  --cohort data/exp2/exp2_golden_cohort_points.tsv \
+  --features data/exp2/l1_l2_pka_features.tsv \
+  --rigid-curves data/exp2/pypka_rigid_curves.jsonl \
+  --relaxed-curves data/exp2/pypka_relaxed_curves_rc21.jsonl \
+  --foldx-extra data/exp2/exp2_foldx_v66m_extra.tsv \
+  --outdir results/exp2
+```
+
+The output tables (`exp2_predictions_all_tiers.tsv`,
+`exp2_five_tier_summary.tsv`, `exp2_tier_pairwise_wilcoxon.tsv`,
+`exp2_winwin_decision.json`, `exp2_foldx_coverage.tsv`) reproduce the released
+files. `code/exp2/make_figS8.py` regenerates Figure S8.
+
+The upstream computation scripts are also included:
+
+- `build_exp2_cohort.py` — build the cohort table and WT RSA
+- `prepare_l1_l2_features.py`, `batch_kaml.py`, `parse_kaml_mutant.py` — L1
+  PROPKA3 and L2 KaML-CBtree single-site pKa features
+- `run_pypka_wt_mut.py`, `fix_pypka_charge_curves.py` — rigid-backbone PypKa
+  curves (L4a/L4b) and None-site resolution
+- `run_l5_relax_pb.py`, `run_l5_wt_matched_shell_rc21.py` — PyRosetta
+  FastRelax and matched 10 Å WT-shell PypKa (L5a/L5b)
+
+These scripts expect the original analysis-workspace layout (reference
+structures PDB 1A2T chain A and 107L chain A, FoldX-built mutant structures,
+PypKa 2.10.0, PyRosetta 2026.6, KaML-CBtree); the structures, FoldX binaries
+and model pickles are not redistributed and their paths must be supplied
+locally. `analyze_exp2.py` reproduces the released metrics from the tables
+above without those dependencies.
+
+## Optional environment for Experiments 1–2
+
+The released Experiment 1 and Experiment 2 tables were produced with pandas
+2.3.3 / numpy 1.26.3 (plus PROPKA3 3.5.1, FreeSASA 2.2.1 and matplotlib 3.9.2).
+The continuum-PB scripts additionally require PypKa 2.10.0 (with delphi4py
+1.3.0 and pdb2pqr 3.8.0), DSSP 4.x (`mkdssp`) and PyRosetta 2026.6; the
+KaML-CBtree model pickles are not redistributed.
+
 ## Minimal rerun from released derived tables
 
 If you only want to reproduce the calibration and endpoint numbers, the

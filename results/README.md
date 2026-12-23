@@ -36,3 +36,28 @@ tables. They contain no raw database dumps and no model weights.
 
 `v14_DATA.json` is the single consolidated file used to check the manuscript
 numbers. The individual files are retained for transparency.
+
+## Experiment 1 — two-stage screening enrichment (`exp1/`)
+
+| File | Contents |
+|---|---|
+| `exp1/exp1_metrics_summary.tsv` | Top-10%/top-20% enrichment (HR, EF, bootstrap CIs, mean stability) for Paired-469, Cross-pH-306 and Strict-272 (All and No-SNase) |
+| `exp1/exp1_pareto_curve.tsv` | Top-K sweep (K = 5–30%) on Cross-pH-306 for the four strategies |
+| `exp1/exp1_directional_check.tsv` | FoldX ΔpH sign check on Cross-pH-306 |
+
+Key values: Cross-pH-306 top-10% relative-shift hit rate C2 − A1 = +12.91 pp
+(0.5161 → 0.6452); No-SNase (n = 117) +8.33 pp (0.5000 → 0.5833).
+
+## Experiment 2 — continuum Poisson–Boltzmann ladder (`exp2/`)
+
+| File | Contents |
+|---|---|
+| `exp2/exp2_predictions_all_tiers.tsv` | Point-level predictions for the 220 golden-cohort points across the eight tiers |
+| `exp2/exp2_five_tier_summary.tsv` | Group × tier metrics (Spearman ρ, Pearson r, β₁, compression C, MAE, RMSE) with bootstrap CIs (88 rows) |
+| `exp2/exp2_tier_pairwise_wilcoxon.tsv` | Pairwise Wilcoxon signed-rank tests on per-mutation RMSE/MAE with BH-FDR (280 rows) |
+| `exp2/exp2_winwin_decision.json` | Win–Win decision rules (Case A triggers: L4b_PypKa_eps10, L5b_RelaxPB_eps10) |
+
+Key values (Pooled_Buried, 31 mutations / 141 non-reference points): L4a
+ρ = 0.814, C = 0.855; L4b ρ = 0.779, C = 1.798, MAE = 0.882; L5b ρ = 0.783,
+C = 1.698, MAE = 0.896; L3_FoldX ρ = 0.174, β₁ = 0.050, C = 19.942,
+MAE = 1.515; L0_UnfoldedNull ρ = 0.810; L1_PROPKA3 ρ = 0.729; L2_KaML ρ = 0.849.

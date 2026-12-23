@@ -25,6 +25,12 @@ derived, harmonized values, not a copy of the raw upstream databases.
 Ordered pairs of measurements for the same UniProt–substitution–method group
 with `1.5 <= ΔpH <= 4.0`, used for the cross-pH slope analysis.
 
+## `exp2/` — Experiment 2 golden-cohort tables
+
+Derived tables for the 45-mutation / 220-point golden cohort used in the
+continuum Poisson–Boltzmann analysis (Experiment 2). See `exp2/README.md` for
+the file-by-file description.
+
 ## Licensing
 
 See `../DATA_LICENSES.md`. Upstream FireProtDB and ThermoMutDB terms continue to

@@ -77,6 +77,36 @@ external paths are supplied through environment variables.
 | `97b_write_v14_ledger.py` | Write the human-readable `NUMBERS_LEDGER.md` |
 | `98_combine_foldx_manifest.py` | Combine FoldX structure manifests |
 
+## Experiment 1 — two-stage screening enrichment (`exp1/`)
+
+| Script | Purpose |
+|---|---|
+| `exp1/run_exp1_enrichment.py` | Simulated two-stage top-k screening enrichment, Pareto sweep and direction check |
+
+Run from the repository root with `--cv results/cv_predictions.tsv --fx results/foldx_raw_physical.tsv`.
+
+## Experiment 2 — continuum Poisson–Boltzmann physical ladder (`exp2/`)
+
+| Script | Purpose |
+|---|---|
+| `exp2/build_exp2_cohort.py` | Build the 45-mutation / 220-point golden cohort and WT RSA |
+| `exp2/prepare_l1_l2_features.py` | Assemble L1 PROPKA3 and L2 KaML-CBtree pKa features |
+| `exp2/batch_kaml.py` | Parallel KaML-CBtree mutant pKa prediction |
+| `exp2/parse_kaml_mutant.py` | Parse KaML-CBtree mutant pKa CSVs into `kaml_mutant_pka.tsv` |
+| `exp2/run_pypka_wt_mut.py` | Rigid-backbone PypKa charge curves (L4a/L4b) |
+| `exp2/fix_pypka_charge_curves.py` | Reconstruct PypKa curves whose site pKa falls outside pH 1–12 |
+| `exp2/run_l5_relax_pb.py` | PyRosetta local 10 Å FastRelax followed by PypKa (L5) |
+| `exp2/run_l5_wt_matched_shell_rc21.py` | Matched 10 Å WT-shell FastRelax and repaired PypKa (L5a/L5b) |
+| `exp2/analyze_exp2.py` | Eight-tier metrics, bootstrap CIs, pairwise Wilcoxon/BH-FDR and decision rules |
+| `exp2/make_figS7.py` | Supplementary Figure S7 (Experiment 1) |
+| `exp2/make_figS8.py` | Supplementary Figure S8 (Experiment 2) |
+
+`analyze_exp2.py`, `make_figS7.py` and `make_figS8.py` run from the released
+tables (`data/exp2/`, `results/exp1/`, `results/exp2/`); see `../REPRODUCE.md`
+§11–12 for the exact commands. The upstream computation scripts expect the
+original analysis-workspace layout (reference structures, FoldX-built mutant
+structures, PypKa, PyRosetta, KaML-CBtree), which is not redistributed.
+
 ## Environment variables
 
 | Variable | Used by | Meaning |
