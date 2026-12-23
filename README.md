@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158683.svg)](https://doi.org/10.5281/zenodo.25158683)
 
+Archived releases: v1.1.0 at [10.5281/zenodo.25581551](https://doi.org/10.5281/zenodo.25581551); v1.0.0 at [10.5281/zenodo.25158684](https://doi.org/10.5281/zenodo.25158684).
+
 **pH-Decouple** is the public code and derived-data release for a pH-resolved
 protein-stability benchmark. It contains the harmonized measurement table, the
 core analysis scripts, the key result files, and the main figures needed to
@@ -241,11 +243,15 @@ their own terms; see `DATA_LICENSES.md`. Code is released under the MIT License.
 
 This repository accompanies the manuscript *Complementary deep learning and
 force fields enable two-stage pH-dependent protein stability prediction*. The
-v1.0.0 snapshot is archived on Zenodo:
+v1.1.0 snapshot is archived on Zenodo:
 
-- **Version DOI (v1.0.0):** [10.5281/zenodo.25158684](https://doi.org/10.5281/zenodo.25158684)
+- **Version DOI (v1.1.0):** [10.5281/zenodo.25581551](https://doi.org/10.5281/zenodo.25581551)
 - **Concept DOI (latest version):** [10.5281/zenodo.25158683](https://doi.org/10.5281/zenodo.25158683)
-- **GitHub release:** [v1.0.0](https://github.com/ZhaoZixian118/pH_Decouple/releases/tag/v1.0.0)
+- **GitHub release:** [v1.1.0](https://github.com/ZhaoZixian118/pH_Decouple/releases/tag/v1.1.0)
+
+The earlier v1.0.0 snapshot is archived at
+[10.5281/zenodo.25158684](https://doi.org/10.5281/zenodo.25158684)
+([release v1.0.0](https://github.com/ZhaoZixian118/pH_Decouple/releases/tag/v1.0.0)).
 
 Please cite the version DOI for reproducibility and the concept DOI for the
 latest archived version.
